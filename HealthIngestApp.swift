@@ -1,10 +1,3 @@
-//
-//  HealthIngestApp.swift
-//  HealthIngest
-//
-//  Created by Atharva Kulkarni on 12/10/25.
-//
-
 import SwiftUI
 
 @main

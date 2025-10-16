@@ -6,6 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		454767052E9B8E6E00EFA5E4 /* HealthStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 454767042E9B8E6E00EFA5E4 /* HealthStore.swift */; };
+		454767072E9B8E8E00EFA5E4 /* AnchorStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 454767062E9B8E8E00EFA5E4 /* AnchorStore.swift */; };
+		454767092E9B8EA300EFA5E4 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 454767082E9B8EA300EFA5E4 /* Models.swift */; };
+		4547670B2E9B8EC100EFA5E4 /* Uploader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4547670A2E9B8EC100EFA5E4 /* Uploader.swift */; };
+		4547670D2E9B8EDC00EFA5E4 /* HealthIngestor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4547670C2E9B8EDC00EFA5E4 /* HealthIngestor.swift */; };
+		4587C6F52E9B9CB200731EC5 /* HealthIngestApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 454767102E9B8F0D00EFA5E4 /* HealthIngestApp.swift */; };
+		4587C6F62E9B9D5F00731EC5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4547670E2E9B8EF100EFA5E4 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		454766E42E9B8C5B00EFA5E4 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,11 +37,43 @@
 		454766D62E9B8C5800EFA5E4 /* HealthIngest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HealthIngest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		454766E32E9B8C5B00EFA5E4 /* HealthIngestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HealthIngestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		454766ED2E9B8C5B00EFA5E4 /* HealthIngestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HealthIngestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		454767042E9B8E6E00EFA5E4 /* HealthStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthStore.swift; sourceTree = "<group>"; };
+		454767062E9B8E8E00EFA5E4 /* AnchorStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnchorStore.swift; sourceTree = "<group>"; };
+		454767082E9B8EA300EFA5E4 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		4547670A2E9B8EC100EFA5E4 /* Uploader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uploader.swift; sourceTree = "<group>"; };
+		4547670C2E9B8EDC00EFA5E4 /* HealthIngestor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthIngestor.swift; sourceTree = "<group>"; };
+		4547670E2E9B8EF100EFA5E4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		454767102E9B8F0D00EFA5E4 /* HealthIngestApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthIngestApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		454767022E9B8C9100EFA5E4 /* Exceptions for "HealthIngest" folder in "HealthIngest" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				.swift,
+				Info.plist,
+			);
+			target = 454766D52E9B8C5800EFA5E4 /* HealthIngest */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		454767122E9B95E400EFA5E4 /* Exceptions for "HealthIngest" folder in "Compile Sources" phase from "HealthIngest" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 454766D22E9B8C5800EFA5E4 /* Sources */;
+			membershipExceptions = (
+				.swift,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		454766D82E9B8C5800EFA5E4 /* HealthIngest */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				454767022E9B8C9100EFA5E4 /* Exceptions for "HealthIngest" folder in "HealthIngest" target */,
+				454767122E9B95E400EFA5E4 /* Exceptions for "HealthIngest" folder in "Compile Sources" phase from "HealthIngest" target */,
+			);
 			path = HealthIngest;
 			sourceTree = "<group>";
 		};
@@ -75,6 +117,13 @@
 		454766CD2E9B8C5800EFA5E4 = {
 			isa = PBXGroup;
 			children = (
+				454767062E9B8E8E00EFA5E4 /* AnchorStore.swift */,
+				4547670A2E9B8EC100EFA5E4 /* Uploader.swift */,
+				454767082E9B8EA300EFA5E4 /* Models.swift */,
+				454767042E9B8E6E00EFA5E4 /* HealthStore.swift */,
+				4547670C2E9B8EDC00EFA5E4 /* HealthIngestor.swift */,
+				454767102E9B8F0D00EFA5E4 /* HealthIngestApp.swift */,
+				4547670E2E9B8EF100EFA5E4 /* ContentView.swift */,
 				454766D82E9B8C5800EFA5E4 /* HealthIngest */,
 				454766E62E9B8C5B00EFA5E4 /* HealthIngestTests */,
 				454766F02E9B8C5B00EFA5E4 /* HealthIngestUITests */,
@@ -236,6 +285,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				454767072E9B8E8E00EFA5E4 /* AnchorStore.swift in Sources */,
+				454767052E9B8E6E00EFA5E4 /* HealthStore.swift in Sources */,
+				4587C6F62E9B9D5F00731EC5 /* ContentView.swift in Sources */,
+				4547670B2E9B8EC100EFA5E4 /* Uploader.swift in Sources */,
+				4547670D2E9B8EDC00EFA5E4 /* HealthIngestor.swift in Sources */,
+				4587C6F52E9B9CB200731EC5 /* HealthIngestApp.swift in Sources */,
+				454767092E9B8EA300EFA5E4 /* Models.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -393,10 +449,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HealthIngest/HealthIngest.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RZG7S9268M;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HealthIngest/Info.plist;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "This app readsd my Health data to export it to my private Drive";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -407,7 +467,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Atharva.HealthIngest;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Atharva.HealthIngest;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -420,10 +480,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HealthIngest/HealthIngest.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RZG7S9268M;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HealthIngest/Info.plist;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "This app readsd my Health data to export it to my private Drive";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -434,7 +498,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Atharva.HealthIngest;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Atharva.HealthIngest;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
